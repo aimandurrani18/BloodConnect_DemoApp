@@ -1,0 +1,5 @@
+const DonorDashboard = () => {
+  return <div className="min-h-screen flex items-center justify-center text-gray-500">Donor Dashboard Under Construction</div>;
+};
+
+export default DonorDashboard;
